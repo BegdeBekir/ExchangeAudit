@@ -4,6 +4,10 @@
 
 **Finds Exchange front ends, reads the four-part build from the places Exchange publishes it, compares it with Microsoft's fix levels and support dates, and lists the endpoints that still take a password in Basic authentication.**
 
+![ExchangeAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Exchange 2013, 2016 and 2019 are out of support (2013 since April 2023, 2016 and 2019 since 14 October 2025), and
 three pre-authentication bug chains made on-premises Exchange the most exploited server of the 2020s. Every one of
 these questions is answered by the build number. ExchangeAudit gets it without credentials:
